@@ -412,3 +412,27 @@ progress {
 }
 
 .photo img{border-radius:18px}
+@media (orientation: portrait) {
+  #rotate { display:none }
+  header { height:auto; min-height:56px; gap:4px; justify-content:space-between; padding:5px 0 }
+  header button { margin:0; padding:5px 8px; min-width:36px; font-size:13px }
+  header small { padding:6px; letter-spacing:0; margin:0 }
+  #orbit { width:36vw; pointer-events:none; bottom:4vh }
+  .welcome { margin:5vh 3vw; padding:0 }
+  .welcome h1 { font-size:clamp(40px,12vw,72px) }
+  .chapter { margin:2vh auto }
+  .deck { position:static; flex-direction:column; align-items:stretch; gap:8px; margin:2vh auto }
+  .deck .pip { display:none }
+  .deck > div:last-child { margin:0; display:flex; flex-wrap:wrap }
+  .strip { gap:4px; padding:7px }
+  .strip button,.building button { margin:2px; padding:5px 9px }
+  .building { grid-template-columns:minmax(0,1fr) auto auto auto; font-size:12px; overflow-wrap:anywhere }
+  .lesson { grid-template-columns:minmax(0,1fr); gap:10px; padding:10px }
+  .photo img { max-height:36dvh }
+  .lesson button:not(.target) { margin:2px; padding:5px 8px }
+  .lesson h3 { margin:5px 0 }
+  .homecoming { max-width:95%; padding:15px; background:#112440ca; border-radius:20px }
+  #forms button { font-size:12px; padding:6px; margin:2px }
+  #arrows { top:65px }
+  .caption { width:90%; text-align:center }
+}
